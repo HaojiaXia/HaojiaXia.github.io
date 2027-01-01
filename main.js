@@ -26,7 +26,7 @@ function changeLanguage(language) {
   for (const item of translatedAttributes) item.element.setAttribute(item.attribute, item[language]);
   const otherName = document.querySelector(".other-name");
   if (otherName) otherName.lang = english ? "zh-CN" : "en";
-  languageButton.querySelector("span").textContent = english ? "中文" : "EN";
+  languageButton.querySelector("span").textContent = english ? "中文" : "English";
   languageButton.title = english ? "切换到中文" : "Switch to English";
   languageButton.setAttribute("aria-label", languageButton.title);
   // Explicit language on local links also works when file pages have separate storage.

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f6">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="夏颢嘉的研究方向与致密星模型。">
   <title data-en="My research · Haojia Xia">我的研究 · 夏颢嘉</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -14,7 +14,6 @@
   <a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
   <header class="site-header">
     <div class="container bar">
-      <a class="brand" href="index.html" aria-label="夏颢嘉 · 首页" data-en-aria="Haojia Xia · Home"><img src="assets/mark.svg" width="34" height="34" alt=""><span lang="en">Haojia Xia</span></a>
       <nav aria-label="主导航" data-en-aria="Main navigation">
         <a href="index.html" data-en="Home">首页</a>
         <a href="research.html" aria-current="page" data-en="Research">我的研究</a>
@@ -22,19 +21,18 @@
         <a href="notes.html" data-en="Notes">科研随笔</a>
         <a href="blog.html" data-en="Blog">碎碎念</a>
       </nav>
-      <button id="lang" type="button" hidden aria-label="Switch to English"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span>EN</span></button>
+      <button id="lang" type="button" hidden aria-label="Switch to English"><span>English</span></button>
     </div>
   </header>
   <main id="main">
 <div class="container inner-page">
   <div class="page-head">
-    <p class="overline" lang="en">Research</p>
     <h1 data-en="My Research">我的研究</h1>
   </div>
   <div class="research-rows">
     <article class="research-row">
       <figure class="research-figure">
-        <img src="assets/compact-model.svg" width="720" height="360" alt="快速旋转的致密星及其赤道附近的能层示意。" data-en-alt="Schematic of a rapidly rotating compact star with an ergoregion near its equator.">
+        <a href="assets/ergostar-region.png" class="figure-link"><img src="assets/ergostar-region.png" width="1206" height="888" alt="奇子星的引力质量与中心密度。青色区域为稳定能层星，品红色曲线为最大能量提取路径。" data-en-alt="Mass versus central density. Cyan marks stable strangeon ergostars and magenta the maximum energy extraction path."></a>
       </figure>
       <div class="research-copy">
         <h2 data-en="Ergostars">能层星</h2>
@@ -45,7 +43,7 @@
     </article>
     <article class="research-row">
       <figure class="research-figure">
-        <img src="assets/mode-decay.svg" loading="lazy" width="720" height="360" alt="振幅随时间衰减的振荡示意曲线。" data-en-alt="Illustrative oscillation with an amplitude that decreases in time.">
+        <a href="assets/w-mode-branches.png" class="figure-link"><img src="assets/w-mode-branches.png" loading="lazy" width="1488" height="1299" alt="十二种物态方程下，沿最大能量提取路径的 w 模复频率与振幅衰减时间。" data-en-alt="Complex w-mode frequencies and amplitude damping times along the maximum energy extraction paths for twelve equations of state."></a>
       </figure>
       <div class="research-copy">
         <h2 data-en="The w-mode instability">w-mode 不稳定性</h2>
@@ -54,19 +52,9 @@
         <a class="text-link" href="publications.html#paper-wmode" lang="en">The <i>w</i>-mode instability of strangeon ergostars and its impact on energy extraction</a>
       </div>
     </article>
-    <article class="research-row" id="rotating-star-equilibria">
-      <figure class="research-figure">
-        <img src="assets/equilibrium-surrogate.svg" loading="lazy" width="720" height="360" alt="两阶段研究设想。先用扩散模型辅助 LORENE 迭代，再用神经算子和扩散模型联合预测旋转星的平衡构型。" data-en-alt="Two proposed stages. A diffusion model first assists the LORENE iteration. A neural operator and a diffusion model then act together as a surrogate for the full equilibrium calculation.">
-      </figure>
-      <div class="research-copy">
-        <h2 data-en="Neural Operators and Diffusion Models as Surrogate Solvers for Stellar Equilibria">神经算子与扩散模型代理星体平衡态求解</h2>
-        <p data-en="Step 1. I’ll first train a diffusion model on existing stellar equilibrium solutions and incorporate it into LORENE’s iterative solver. I’ll then test whether it can reduce numerical instabilities when computing equilibria for stars rotating near the Keplerian limit.">第一步，先用已有背景训练一个扩散模型，并引入 LORENE 的迭代过程，看看能否缓解求解近kepler转速的平衡构型时出现的数值不稳定性。</p>
-        <p data-en="Step 2. I’ll explore whether a neural operator and a diffusion model can together serve as a surrogate for the entire LORENE solver and predict stellar equilibrium configurations directly.">第二步，试试能不能用神经算子和扩散模型完整替代 LORENE 的求解过程，直接给出平衡构型。</p>
-      </div>
-    </article>
   </div>
 </div>
   </main>
-  <footer class="site-footer"><div class="container foot"><span class="signature" lang="en">Haojia Xia</span></div></footer>
+  <footer class="container site-footer"><small lang="en">© Haojia Xia</small></footer>
 </body>
 </html>
